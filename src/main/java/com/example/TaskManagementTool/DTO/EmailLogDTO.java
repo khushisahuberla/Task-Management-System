@@ -25,6 +25,8 @@ public class EmailLogDTO {
 	public String getSubject() {
 		return subject;
 	}
+
+	// Hello
 	public void setSubject(String subject) {
 		this.subject = subject;
 	}
